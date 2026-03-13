@@ -1,4 +1,5 @@
-﻿using System;
+using System;
+using Bank_Game_App;
 class Program
 {
     static void Main()
@@ -26,7 +27,6 @@ class Program
 
                 Console.WriteLine("Invalid input! Please enter only 'w' or 'd'.");
             }
-
             Console.Write("Enter Amount: ");
             double amount1 = Convert.ToDouble(Console.ReadLine());
 
@@ -57,8 +57,8 @@ class Program
                 acc2.Deposit(amount2);
         }
         Console.WriteLine("\nFinal Balances:");
-        Console.WriteLine($"Account1: {acc1.Balance}");
-        Console.WriteLine($"Account2: {acc2.Balance}");
+        Console.WriteLine("Account1: {acc1.Balance}");
+        Console.WriteLine("Account2: {acc2.Balance}");
 
         if (acc1.Balance > acc2.Balance)
             Console.WriteLine("Account1 Wins!");
